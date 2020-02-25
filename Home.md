@@ -20,9 +20,12 @@ There are several other features/buttons.
 * Lookup Selected on Yotes - Just like it sounds, when you click this button it will open your default browser and look up the selected item on Optim Shi's Asheron's Call Wonder Emporium.
 * Lookup Selected PCAPs Export - Clicking this button will open your default browser and lookup the selected item on the PCAPs weenie repo.
 * Remove Instance - If you created an item with Create Instance, this will remove the item from the world.
-* My Location - This will give you the /loc of where you currently are in the world.  Also, all locations are saved to a file named _________, in the folder location ___________
+* My Location - This will give you the /loc of where you currently are in the world.  Also, all locations are saved to a file named AceCreator Locations.txt, in the folder location %UserProfile%\Documents\Decal Plugins\AceContentCreator
 * Delete Selected - This will delete the selected item from the world
 * Refresh File Lists - Clicking Button will refresh the files in your drop down lists (for example if you add files outside of the game environment)
 * Get Info - By clicking this button, it will get the info of the selected item, populate the space about the bottom buttons, and populate the WCID fields.
+
+
+%UserProfile%\Documents\Decal Plugins\AceContentCreator
 
 This plugin is currently being developed, so there maybe features not mentioned here yet.  For the most update features, consult the commits page to see what has been added.
