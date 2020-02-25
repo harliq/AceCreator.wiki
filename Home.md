@@ -17,10 +17,12 @@ When you import a file, it auto populates the WCID field.  In doing so you can c
 If you wish to export a weenie, you can type in the WCID in the Export WCID field, then click the export JSON/SQL Button.  Also, if you click on an item in the environment, and click GetInfo, it will auto-populate the those WCID fields automatically.
 ### Other Features
 There are several other features/buttons.  
-Lookup Selected on Yotes - Just like it sounds, when you click this button it will open your default browser and look up the selected item on Optim Shi's Asheron's Call Wonder Emporium.
-Lookup Selected PCAPs Export - Clicking this button will open your default browser and lookup the selected item on the PCAPs weenie repo.
-Remove Instance - If you created an item with Create Instance, this will remove the item from the world.
-My Location - This will give you the /loc of where you currently are in the world.  Also, all locations are saved to a file named 
+* Lookup Selected on Yotes - Just like it sounds, when you click this button it will open your default browser and look up the selected item on Optim Shi's Asheron's Call Wonder Emporium.
+* Lookup Selected PCAPs Export - Clicking this button will open your default browser and lookup the selected item on the PCAPs weenie repo.
+* Remove Instance - If you created an item with Create Instance, this will remove the item from the world.
+* My Location - This will give you the /loc of where you currently are in the world.  Also, all locations are saved to a file named _________, in the folder location ___________
+* Delete Selected - This will delete the selected item from the world
+* Refresh File Lists - Clicking Button will refresh the files in your drop down lists (for example if you add files outside of the game environment)
+* Get Info - By clicking this button, it will get the info of the selected item, populate the space about the bottom buttons, and populate the WCID fields.
 
-
- This is initial release, but I have tested it as much as I can. If there are any bugs, let me know. If you add more files to your content folders, just click Refresh Files List to update both file lists
+This plugin is currently being developed, so there maybe features not mentioned here yet.  For the most update features, consult the commits page to see what has been added.
