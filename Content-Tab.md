@@ -1,4 +1,3 @@
-## Content Tab 
 
 ![Content Tab](https://raw.githubusercontent.com/harliq/AceCreator/master/docs/images/ContentTab.JPG)
 
