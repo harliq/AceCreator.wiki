@@ -25,7 +25,4 @@ There are several other features/buttons.
 * Refresh File Lists - Clicking Button will refresh the files in your drop down lists (for example if you add files outside of the game environment)
 * Get Info - By clicking this button, it will get the info of the selected item, populate the space about the bottom buttons, and populate the WCID fields.
 
-
-%UserProfile%\Documents\Decal Plugins\AceContentCreator
-
 This plugin is currently being developed, so there maybe features not mentioned here yet.  For the most update features, consult the commits page to see what has been added.
