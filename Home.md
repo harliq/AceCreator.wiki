@@ -16,5 +16,11 @@ When you import a file, it auto populates the WCID field.  In doing so you can c
 ### Exporting
 If you wish to export a weenie, you can type in the WCID in the Export WCID field, then click the export JSON/SQL Button.  Also, if you click on an item in the environment, and click GetInfo, it will auto-populate the those WCID fields automatically.
 ### Other Features
+There are several other features/buttons.  
+Lookup Selected on Yotes - Just like it sounds, when you click this button it will open your default browser and look up the selected item on Optim Shi's Asheron's Call Wonder Emporium.
+Lookup Selected PCAPs Export - Clicking this button will open your default browser and lookup the selected item on the PCAPs weenie repo.
+Remove Instance - If you created an item with Create Instance, this will remove the item from the world.
+My Location - This will give you the /loc of where you currently are in the world.  Also, all locations are saved to a file named 
+
 
  This is initial release, but I have tested it as much as I can. If there are any bugs, let me know. If you add more files to your content folders, just click Refresh Files List to update both file lists
