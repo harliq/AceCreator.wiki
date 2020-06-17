@@ -1,6 +1,7 @@
 # AceCreator Wiki
 
 ### AceCreator is a Decal Plugin to help with creating content on ACE
+![](https://github.com/harliq/AceCreator/blob/master/docs/images/ContentTab.png)
 
 ## To Install
 1. Compile the DLL or download the AceCreator.dll from [Releases (click here)](https://github.com/harliq/AceCreator/releases). 
