@@ -3,8 +3,12 @@ Warning - This tab has advanced commands.  While there are certain safeguards to
 
 The main objective of the Advanced Tab is to place generators or encounters and link child objects to those parent objects.
 
-* Select Parent Object Dropdown - A custom list of generators available to create an instance of.  By default, a list has been generated of basic usable generators.  You can customize this list.
-* Edit Dropdown List - Will open .ini file in your default text editor. This file holds the items that are displayed in the above list.  Once you are finished editing the file, save and then close the editor.
+* Select Parent Object Drop down - A custom list of generators available to create an instance of.  By default, a list has been generated of basic usable generators.  You can customize this list.
+* Edit Drop down List - Will open .ini file in your default text editor. This file holds the items that are displayed in the above list.  Once you are finished editing the file, save and then close the editor.
 * Refresh List - Once you have edited/added items in the .ini file, click this button to update the dropdown list.
 
 ## Parent/Child Linking
+* Parent GUID - Enter the parent GUID or click the Get Parent GUID Button (populates the Parent GUID textbox).
+* Child WCID - Enter the child WCID or use the drop down list to choose the WCID (list is populated from your content\sql\weenies folder).
+* Link Child WCID to Parent - Links the child WCID to the parent GUID.
+* Remove Instance - Removes an instance of a landblock object.  If you remove a parent instance, a pop up will confirm you want to remove it.
