@@ -1,4 +1,6 @@
-# Advanced Tab
+## Advanced Tab - Linking Parent Child Objects
+![](https://github.com/harliq/AceCreator/blob/master/docs/images/AdvancedTab.PNG)
+
 Warning - This tab has advanced commands.  While there are certain safeguards to keep bad things from happening, you can easily cause issues if your not careful.
 
 The main objective of the Advanced Tab is to place generators or encounters and link child objects to those parent objects.
