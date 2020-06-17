@@ -5,7 +5,7 @@
 ## To Install
 1. Compile the DLL or download the AceCreator.dll from [Releases (click here)](https://github.com/harliq/AceCreator/releases). 
 1. Put AceCreator.dll in a folder, add it to Decal, load client. 
-1. Then set your paths to your servers Content Folders and click save paths. Will create an acecreator.ini in the same folder as the AceCreator.dll. You can also set the paths in the acecreator.ini.  You can open the file by clicking the Open .ini button.
+1. Then set your paths to your servers Content Folders and click save paths. Will create an acecreator.ini in the same folder as the AceCreator.dll. You can also set the paths in the acecreator.ini.  You can open the file by clicking the Open .ini button on the Paths Tab.
 ## Using
 Using Ace Creator is basically the same way you would with the command line.  If you want to import a file, select the file from the drop down list, and click Import.  If you wish to edit the file, if you click Edit SQL/JSON, it will open the file in your default editor for that type of file.
 ### Importing
