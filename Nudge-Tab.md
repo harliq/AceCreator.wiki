@@ -1,5 +1,5 @@
 ## Nudge - Moving and rotating landblock object instances.
-![](https://raw.githubusercontent.com/harliq/AceCreator/master/docs/images/NudgeTab.JPG)
+![](https://raw.githubusercontent.com/harliq/AceCreator/master/docs/images/NudgeTab.PNG)
 
 ### Increment 
 The amount you want to move the object (in AC meters).  Increment is a float, so you can use decimals for smaller increments.  You can only move the object in 8 cardinal directions.  Up and down is for Z-height.  Moves the object up or down.
