@@ -1,5 +1,5 @@
 
-![Content Tab](https://raw.githubusercontent.com/harliq/AceCreator/master/docs/images/ContentTab.PNG)
+![Content Tab](https://raw.githubusercontent.com/harliq/AceCreator/master/docs/images/ContentTab.png)
 
 
 If you want to import a file, select the file from the drop down list, and click Import.  If you wish to edit the file, if you click Edit SQL/JSON, it will open the file in your default editor for that type of file.
