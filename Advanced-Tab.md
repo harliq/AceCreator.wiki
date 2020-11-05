@@ -14,4 +14,5 @@ The main objective of the Advanced Tab is to place generators or encounters and 
 * Child WCID - Enter the child WCID or use the drop down list to choose the WCID (list is populated from your content\sql\weenies folder).
 * Link Child WCID to Parent - Links the child WCID to the parent GUID.
 * Remove Instance - Removes an instance of a landblock object.  If you remove a parent instance, a pop up will confirm you want to remove it.
+* Add Encounter - Adds an encounter of the specified Generator WCID.
 * Remove Encounter - Removes selected encounter from the DB.
